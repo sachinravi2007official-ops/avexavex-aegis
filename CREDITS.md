@@ -1,3 +1,7 @@
+## Original project attribution
+
+This repository is a modified ΛVΞX edition of the original game. The original code and assets remain credited below; the game branding and deployment packaging have been modified by ΛVΞX.
+
 # Credits
 
 **[AEGIS](https://github.com/Mnilax/aegis) by [Mnilax](https://x.com/mnilax)**
