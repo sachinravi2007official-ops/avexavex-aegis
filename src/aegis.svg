@@ -9,10 +9,8 @@
     </linearGradient>
   </defs>
   <g transform="translate(8 7)" fill="url(#silver)" stroke="url(#edge)" stroke-width="1">
-    <path d="M38 0 50 25 76 38 50 51 38 76 26 51 0 38 26 25Z"/>
-    <path d="M38 12 45 31 64 38 45 45 38 64 31 45 12 38 31 31Z" fill="#0b1420" stroke="none"/>
-    <path d="M38 18 46 38 38 58 30 38Z"/>
-    <path d="M18 38 38 30 58 38 38 46Z" fill="#e8f1fa" stroke="none"/>
+    <path d="M0 0h20l18 25L56 0h20v20L51 38l25 18v20H56L38 51 20 76H0V56l25-18L0 20Z"/>
+    <path d="m27 27 11 7 11-7-7 11 7 11-11-7-11 7 7-11Z" fill="#0b1420" stroke="none"/>
   </g>
   <text x="112" y="67" fill="url(#silver)" font-family="Oxanium, 'Arial', sans-serif" font-size="65" font-weight="700" letter-spacing="5">ΛVΞX</text>
 </svg>
