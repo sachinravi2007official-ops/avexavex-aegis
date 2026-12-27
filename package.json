@@ -1,5 +1,5 @@
 {
-  "name": "aegis",
+  "name": "avex-aegis",
   "private": true,
   "version": "0.36.0",
   "type": "module",
@@ -25,11 +25,11 @@
     "playwright-core": "^1.56.1"
   },
   "license": "SEE LICENSE IN LICENSE",
-  "description": "A browser flight sandbox with destructible city blocks, modular suits and an invasion campaign.",
-  "author": "Mnilax (https://x.com/mnilax)",
-  "homepage": "https://aegis.mnimiy.com",
+  "description": "ΛVΞX browser flight simulator with a destructible city, modular suits and an invasion campaign.",
+  "author": "ΛVΞX project; original AEGIS by Mnilax (https://x.com/mnilax)",
+  "homepage": "https://avex-aegis.vercel.app",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Mnilax/aegis.git"
+    "url": "git+https://github.com/sachinravi2007official-ops/avexavex-aegis.git"
   }
 }
