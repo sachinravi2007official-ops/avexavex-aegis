@@ -13,9 +13,8 @@
 </g>
 <g transform="translate(990 142)" fill="none" stroke="#9ebbd4" opacity=".45"><circle r="120" stroke-dasharray="3 10" stroke-width="3"/><circle r="95"/><path d="M-155 0h310M0-155v310"/></g>
 <g transform="translate(72 76)">
- <path d="M39 0 51 25 78 39 51 52 39 79 26 52 0 39 26 25Z" fill="url(#metal)"/>
- <path d="M39 15 47 33 64 39 47 46 39 64 31 46 14 39 31 33Z" fill="#0c1724"/>
- <path d="M39 22 46 39 39 56 32 39Z" fill="url(#metal)"/>
+ <path d="M0 0h20l19 25L58 0h20v20L53 39l25 19v20H58L39 53 20 78H0V58l25-19L0 20Z" fill="url(#metal)"/>
+ <path d="m28 28 11 7 11-7-7 11 7 11-11-7-11 7 7-11Z" fill="#0c1724"/>
  <text x="116" y="65" font-family="Oxanium,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="7" fill="url(#metal)">ΛVΞX</text>
  <text x="120" y="105" font-family="monospace" font-size="15" letter-spacing="5" fill="#91b4d2">FLIGHT · COMBAT · DESTRUCTION</text>
 </g>
