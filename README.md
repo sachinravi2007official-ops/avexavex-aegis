@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://aegis.mnimiy.com"><img src="docs/media/banner.svg" width="100%" alt="AEGIS. Fly, fight and destroy."></a>
+  <a href="https://avex-aegis.vercel.app"><img src="docs/media/banner.svg" width="100%" alt="ΛVΞX. Fly, fight and destroy."></a>
 </p>
 
 <h3 align="center">A destructible city and a pair of rocket boots.</h3>
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://aegis.mnimiy.com"><strong>Play AEGIS ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://avex-aegis.vercel.app"><strong>Play ΛVΞX ↗</strong></a> &nbsp; · &nbsp;
   <a href="#run-it-locally">Quick start</a> &nbsp; · &nbsp;
   <a href="#build-with-an-agent">Agent quick start</a> &nbsp; · &nbsp;
   <a href="#flight-math">Flight math</a> &nbsp; · &nbsp;
@@ -48,15 +48,15 @@ Press **H** in the hangar for controls and flight tricks.
 Use Git, [Node.js 24 with npm](.github/workflows/check.yml) and a browser with WebGL 2. Blender is optional. For a smaller project with just the pilot and a new flight course, [skip to the starter](#make-your-own-game).
 
 ```sh
-git clone --depth 1 https://github.com/Mnilax/aegis.git
-cd aegis
+git clone --depth 1 https://github.com/sachinravi2007official-ops/avexavex-aegis.git
+cd avexavex-aegis
 npm run setup
 npm start
 ```
 
 `setup` replaces local dependencies using the lockfile with install scripts disabled, builds the game and Motion Lab, then verifies the output. For later edits, run `npm run build` and refresh the browser.
 
-Open [the game](http://127.0.0.1:4173/) or [Motion Lab](http://127.0.0.1:4173/lab). To play offline, open `dist/AEGIS.html` directly. It embeds the game code, audio, fonts, textures and meshes. The second file, `dist/Motion Lab.html`, lets you step through suit animations frame by frame.
+Open [the game](http://127.0.0.1:4173/) or [Motion Lab](http://127.0.0.1:4173/lab). To play offline, open `dist/index.html` directly. It embeds the game code, audio, fonts, textures and meshes. The second file, `dist/Motion Lab.html`, lets you step through suit animations frame by frame.
 
 | Input | Action |
 |---|---|
@@ -79,7 +79,7 @@ Use [AGENTS.md](AGENTS.md) with any coding assistant. Codex users can open this 
 
 ### Make your own game
 
-[![Sky Relay, a standalone flight course built with the AEGIS pilot](docs/media/sky-relay.jpg)](examples/sky-relay/)
+[![Sky Relay, a standalone flight course built with the ΛVΞX pilot](docs/media/sky-relay.jpg)](examples/sky-relay/)
 
 **Sky Relay** gives you the animated Titan pilot, a sunset harbor, a scored flight course and keyboard and touch controls. The generator copies the required source modules, meshes, animation clips, notices, build scripts and lockfile. You can move the finished project away from this checkout.
 
@@ -94,7 +94,7 @@ npm start
 
 Open [Sky Relay](http://127.0.0.1:4174/) or `dist/index.html`. Edit [course.js](examples/sky-relay/course.js) in **your generated folder** for the route, suit and speed. Change [game.js](examples/sky-relay/game.js) for the rules. Run `npm run build` and `npm test` after edits. With Chrome or Chromium, `npm run test:browser` flies the course offline and saves screenshots in `artifacts/starter/`.
 
-### Extend AEGIS or reuse specific parts
+### Extend ΛVΞX or reuse specific parts
 
 | Goal | Start here |
 |---|---|
