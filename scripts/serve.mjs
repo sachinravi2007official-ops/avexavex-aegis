@@ -2,8 +2,9 @@ import { createServer } from 'node:http'
 import { readFile } from 'node:fs/promises'
 
 const pages = new Map([
-  ['/', 'AEGIS.html'],
-  ['/AEGIS.html', 'AEGIS.html'],
+  ['/', 'index.html'],
+  ['/index.html', 'index.html'],
+  ['/AVEX.html', 'AVEX.html'],
   ['/lab', 'Motion Lab.html'],
   ['/Motion%20Lab.html', 'Motion Lab.html']
 ])
@@ -22,4 +23,4 @@ const server = createServer(async (req, res) => {
     res.writeHead(503).end('Build the game first with npm run build.')
   }
 })
-server.listen(4173, '127.0.0.1', () => console.log('AEGIS http://127.0.0.1:4173/   Motion Lab /lab'))
+server.listen(4173, '127.0.0.1', () => console.log('ΛVΞX http://127.0.0.1:4173/   Motion Lab /lab'))
